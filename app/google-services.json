@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "472074321078",
+    "project_id": "iklink-aad8f",
+    "storage_bucket": "iklink-aad8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:472074321078:android:470a0178c5d3179e193a17",
+        "android_client_info": {
+          "package_name": "com.example.iklink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzpoKAg7ZgVc0N9JVUIXGtJhoOSBmdHmk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
